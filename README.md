@@ -4,7 +4,7 @@
 
 保留原版冒險流程，加入格狀裝備、倉庫及撤離結算的單人模式。
 
-[下載最新版](https://github.com/TWXAXA/backrooms-extraction/releases/latest)
+[下載最新版](https://github.com/Hulin-Backrooms-Mods/backrooms-extraction/releases/latest)
 
 ## 功能
 
@@ -31,7 +31,7 @@
 ## 安裝
 
 1. 安裝與遊戲相容的 BepInEx 5 Mono，啟動一次後關閉遊戲。
-2. 從 [Releases](https://github.com/TWXAXA/backrooms-extraction/releases) 下載 BackroomsExtraction-0.3.1.zip。
+2. 從 [Releases](https://github.com/Hulin-Backrooms-Mods/backrooms-extraction/releases) 下載 BackroomsExtraction-0.3.1.zip。
 3. 解壓縮至遊戲根目錄，合併 BepInEx/plugins。移除同模組的舊版 DLL 後再啟動。
 
 ## 注意事項
