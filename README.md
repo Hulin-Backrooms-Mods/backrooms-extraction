@@ -1,6 +1,6 @@
 # Backrooms Extraction
 
-**後室搜打撤** · v0.3.1
+**後室搜打撤** · v0.3.2
 
 保留原版冒險流程，加入格狀裝備、倉庫及撤離結算的單人模式。
 
@@ -31,7 +31,7 @@
 ## 安裝
 
 1. 安裝與遊戲相容的 BepInEx 5 Mono，啟動一次後關閉遊戲。
-2. 從 [Releases](https://github.com/Hulin-Backrooms-Mods/backrooms-extraction/releases) 下載 BackroomsExtraction-0.3.1.zip。
+2. 從 [Releases](https://github.com/Hulin-Backrooms-Mods/backrooms-extraction/releases) 下載 BackroomsExtraction-0.3.2.zip。
 3. 解壓縮至遊戲根目錄，合併 BepInEx/plugins。移除同模組的舊版 DLL 後再啟動。
 
 ## 注意事項
@@ -46,7 +46,9 @@ src 包含 C# 原始碼。編譯需使用合法安裝的遊戲及 BepInEx 參考
 
 非官方模組。
 
+
 ## 版本驗證
 
-離線測試副本保留 v0.3.1。格狀背包、容器與保留規則通過獨立測試，Steam Build 27684292 的完整撤離流程尚未實測。
+以 Steam build 27806008 參考組件編譯，隔離副本確認模組初始化。完整遊戲流程尚未逐項實測。
 
+需安裝開發者模式模組。

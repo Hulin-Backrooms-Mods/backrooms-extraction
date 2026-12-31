@@ -13,7 +13,7 @@ using BackroomsWorkshop;
 
 namespace BackroomsExtraction
 {
-    [BepInPlugin("local.hulin.extraction", "Backrooms Extraction", "0.3.1")]
+    [BepInPlugin("local.hulin.extraction", "Backrooms Extraction", "0.3.2")]
     public sealed partial class Extraction : BaseUnityPlugin
     {
         private const int MaxCoins = 99999999;
